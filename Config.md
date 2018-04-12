@@ -1,0 +1,1 @@
+You may want to modify the config at `config/byte-items.conf` manually. After saving, execute `/sponge plugins reload` to reload the config.
