@@ -1,8 +1,7 @@
-# ByteItems
-## Admins
+# Admins
 - [Commands & Permissions](https://github.com/randombyte-developer/byte-items/wiki/Commands-&-Permissions)
 
 [Join my Discord server](https://discord.gg/YrecCft) for asking questions and getting fast support.
 
-## Plugin developers
+# Plugin developers
 This plugin has an API to easily retrieve a saved item.
