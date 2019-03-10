@@ -1,5 +1,7 @@
 *Note: `/bi` is an alias for `/byteItems`*
 
+***
+
 #### `/byteItems list`
 Permission: `byteItems.list`
 
