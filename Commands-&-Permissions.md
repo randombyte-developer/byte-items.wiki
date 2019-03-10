@@ -1,6 +1,6 @@
 Note: `/bi` is an alias for `/byteItems`
 
-`/byteItems list`
+# `/byteItems list`
 Permission: `byteItems.list`
 Shows all saved items
 
