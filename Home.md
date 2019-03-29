@@ -21,4 +21,4 @@ and this for the dependency on ByteItems
 compile 'com.github.randombyte-developer:byte-items:vX.X'
 ```
 
-where `vX.X` is the version, like `v2.3`. More info: https://jitpack.io/#randombyte-developer/byte-items
+where `vX.X` is the version, like `v2.4.1`. More info: https://jitpack.io/#randombyte-developer/byte-items
